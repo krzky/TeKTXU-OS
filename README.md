@@ -19,7 +19,7 @@ These are the earliest dates. All but the first are rough guesses and can move.
 | **Desktop** to try in a virtual machine | no date yet |
 | **PC for daily use**, on a few chosen models | 2028 |
 
-More in [Release dates](https://github.com/krzky/TeKTXU-OS/wiki/Release-dates).
+More in [Release dates](wiki/Release-dates.md).
 
 ## What makes it different
 
@@ -33,7 +33,7 @@ More in [Release dates](https://github.com/krzky/TeKTXU-OS/wiki/Release-dates).
 
 In virtual machines: files, a text editor, backup and restore, network with firewall, https and SSH, people with roles and passwords, signed updates, a log, planned jobs and a watchdog. The same kernel source starts on x86-64 and on 64-bit ARM.
 
-The full list, with what is still missing, is in [What is built](https://github.com/krzky/TeKTXU-OS/wiki/What-is-built).
+The full list, with what is still missing, is in [What is built](wiki/What-is-built.md).
 
 ## How it will look
 
@@ -48,21 +48,21 @@ The pictures are design drawings of goals, with sample data. None of these scree
 
 <p align="center"><img src="pictures/phone-home.png" alt="Phone, design drawing" width="260"><br>Phone <em>(drawing, sample data)</em></p>
 
-More screens are in [UI design](https://github.com/krzky/TeKTXU-OS/wiki/UI-design).
+More screens are in [UI design](wiki/UI-design.md).
 
 ## Wiki
 
-- [Name and brand](https://github.com/krzky/TeKTXU-OS/wiki/Name-and-brand)
-- [Release dates](https://github.com/krzky/TeKTXU-OS/wiki/Release-dates)
-- [What is built](https://github.com/krzky/TeKTXU-OS/wiki/What-is-built)
-- [Goals](https://github.com/krzky/TeKTXU-OS/wiki/Goals) and [Roadmap](https://github.com/krzky/TeKTXU-OS/wiki/Roadmap)
-- [Rust and SPARK](https://github.com/krzky/TeKTXU-OS/wiki/Rust-and-SPARK)
-- [How the system is made](https://github.com/krzky/TeKTXU-OS/wiki/How-the-system-is-made)
-- [Safety and data](https://github.com/krzky/TeKTXU-OS/wiki/Safety-and-data)
-- [Devices](https://github.com/krzky/TeKTXU-OS/wiki/Devices)
-- [Quantum computers](https://github.com/krzky/TeKTXU-OS/wiki/Quantum-computers)
-- [UI design](https://github.com/krzky/TeKTXU-OS/wiki/UI-design)
-- [Questions and answers](https://github.com/krzky/TeKTXU-OS/wiki/Questions-and-answers)
+- [Name and brand](wiki/Name-and-brand.md)
+- [Release dates](wiki/Release-dates.md)
+- [What is built](wiki/What-is-built.md)
+- [Goals](wiki/Goals.md) and [Roadmap](wiki/Roadmap.md)
+- [Rust and SPARK](wiki/Rust-and-SPARK.md)
+- [How the system is made](wiki/How-the-system-is-made.md)
+- [Safety and data](wiki/Safety-and-data.md)
+- [Devices](wiki/Devices.md)
+- [Quantum computers](wiki/Quantum-computers.md)
+- [UI design](wiki/UI-design.md)
+- [Questions and answers](wiki/Questions-and-answers.md)
 
 ## Licence
 
