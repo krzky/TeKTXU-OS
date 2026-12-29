@@ -6,18 +6,18 @@ TeKTXU OS is a new operating system, written from the ground up. It is not based
 
 The goal is one system for servers, PCs, tablets and phones, on x86 and ARM processors, and for the ordinary computers that control quantum machines.
 
-> **State on 29 December 2026:** version 1 is in its final test. So far TeKTXU OS has run only in virtual machines, never directly on a real computer. This page holds no source code, and there is nothing to download yet.
+> **State on 29 December 2026:** version 1 is still in test. So far TeKTXU OS has run only in virtual machines, never directly on a real computer. This page holds no source code, and there is nothing to download yet.
 
 ## Release dates
 
-These are the earliest dates. All but the first are rough guesses and can move.
+Version 1 has no date yet. A new date will follow here. The other versions come after it, so their dates are open too.
 
 | What | Earliest |
 |---|---|
-| **Version 1**: a server in a virtual machine | **4 January 2027** |
-| **Version 2**: the first real server | March or April 2027 |
+| **Version 1**: a server in a virtual machine | no date yet |
+| **Version 2**: the first real server | no date yet |
 | **Desktop** to try in a virtual machine | no date yet |
-| **PC for daily use**, on a few chosen models | 2028 |
+| **PC for daily use**, on a few chosen models | no date yet |
 
 More in [Release dates](https://github.com/krzky/TeKTXU-OS/wiki/Release-dates).
 
