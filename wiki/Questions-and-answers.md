@@ -28,7 +28,7 @@ No operating system runs on qubits. The goal is the ordinary computer that contr
 No. Programs in SPARK are proved free of certain kinds of faults. The kernel in Rust is tested, not proved. See [Rust and SPARK](Rust-and-SPARK.md).
 
 **Where does the name come from?**
-From Te Kore Taixu. See [Name and brand](Name-and-brand.md).
+From Teleng Kosmik Taixu. See [Name and brand](Name-and-brand.md).
 
 **I found a mistake or have a question.**
 Please open an [issue](https://github.com/krzky/TeKTXU-OS/issues).
